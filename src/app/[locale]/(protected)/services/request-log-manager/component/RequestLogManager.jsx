@@ -81,6 +81,7 @@ export default function RequestLogManager() {
             const res = await httpDelete(endpoint + params.toString(), {
                 method: 'DELETE',
             });
+            console.log(res);
             if (!res.ok) throw new Error('Bulk deletion failed');
 
             const result = await res.data;
