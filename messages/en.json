@@ -984,6 +984,10 @@
 					"debtList": {
 						"label": "Owners's credit balance list",
 						"description": "list of owners who has credit balance"
+					},
+					"year_closure": {
+						"label": "Financial year close",
+						"description": "detailed transaction of closed financial period"
 					}
 				}
 			},

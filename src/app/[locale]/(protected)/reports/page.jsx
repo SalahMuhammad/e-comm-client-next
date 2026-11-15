@@ -83,6 +83,13 @@ async function page({ params }) {
                     description: t("reportSections.finance.links.debtList.description"),
                     icon: CurrencyDollarIcon,
                     permission: PERMISSIONS.BUSINESS_ACCOUNTS.VIEW
+                },
+                {
+                    href: "/reports/year-closure",
+                    label: 'Year Closure',
+                    description: t("reportSections.finance.links.year_closure.description"),
+                    icon: CurrencyDollarIcon,
+                    // permission: PERMISSIONS.BUSINESS_ACCOUNTS.VIEW
                 }
             ]
         },
