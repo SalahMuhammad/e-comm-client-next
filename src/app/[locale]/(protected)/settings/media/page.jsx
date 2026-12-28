@@ -3,9 +3,10 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import getMediaFiles from './actions';
 import { useTranslations } from 'next-intl';
+import { API_BASE_URL } from "@/config/api";
 
 
-const BASE_URL = process.env.API_URL || 'http://192.168.1.254:8000';
+const BASE_URL = API_BASE_URL;
 const MediaFileBrowser = () => {
     const [res, setRes] = useState([]);
     const [searchTerm, setSearchTerm] = useState('');
