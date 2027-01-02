@@ -13,7 +13,7 @@ RUN apk add --no-cache tzdata
 ENV TZ="Africa/Cairo"
 
 EXPOSE 3000
-RUN echo "API_URL=http://192.168.1.254:8000" > .env
+RUN echo "API_URL=http://localhost:8000" > .env
 RUN npm run build
 
-CMD ["npm", "start", "-H0.0.0.0", "-p3000"]
+CMD ["npm", "run", "dev"]
